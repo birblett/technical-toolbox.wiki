@@ -1,0 +1,52 @@
+## Usage
+
+Configuration is done via the `/toolbox` command, and will read to and write from `saves/<world>/toolbox.conf`, meaning every world has its own set of configurations.
+
+### Command tree
+
+`/toolbox`<br/>
+&nbsp; &nbsp; ⌞`config <option>` - provides info relating to the specified option if not continued.<br/>
+&nbsp; &nbsp; &nbsp; &nbsp; ⌞`<value>` - sets the provided configuration option to the given value. Requires permission level 4 (op).<br/>
+&nbsp; &nbsp; ⌞`reload_configs` - Reloads configured options, fully overwriting existing configurations. Requires permission level 4 (op).<br/>
+&nbsp; &nbsp; ⌞`save_configs` - Writes all current configured options to disk. Requires permission level 4 (op).<br/>
+
+### Viewing configurations
+Configuration-related information can be viewed with `/toolbox config <option>`. By default this is available to all users, but this can be changed via the `configViewPermissionLevel` option. It will provide the current value of the configuration option as well as the default value if the two are different.
+
+### Modifying configurations
+Configurations can be modified by extending the previous command to `/toolbox config <option> <value>`. If the provided value is not a valid value, it will send an error message detailing the types of values allowed.
+
+### Saving configurations
+
+Configurations are viewable by all users by default. Default configuration options will not be saved on server close, world quit, or `/toolbox save_configs` unless otherwise specified. Configuration options not specified within the configuration file will use their default values. 
+
+### Loading or reloading configurations
+
+When loading configuration options on world load or `/toolbox reload_configs`, existing configuration options, including default values, will be completely overwritten even if not specified in `toolbox.conf`.
+
+***
+
+## All options
+
+### Toolbox command
+* `configViewPermissionLevel` - Permission level required to view configurations. Default: `0`
+* `configWriteOnChange` - If enabled, changing configurations will also write to storage. Default: `false`
+* `configWriteOnlyChanges` - If enabled, only non-default configurations will be written to storage. Default: `true`
+### Alias command
+* `aliasDefaultPermission` - Default permission level required to execute aliases. Can be overridden by individual aliases. Default: `0`
+* `aliasDefaultSeparator` - Default argument separator for new aliases. Default: `,`
+### Camera command
+* `cameraCommand` - Camera command string. Default: `cam`
+* `cameraGeneratesChunks` - Whether players in camera mode should load chunks. Separate from the similar gamerule. Default: `false`
+* `cameraCanSpectate` - Whether players in camera mode can spectate (take the perspective of) another entity. Default: `false`
+* `cameraCanTeleport` - Whether players in camera mode are allowed to teleport to other players. Default: `false`
+* `cameraConsoleLogging` - The logging level of camera command actions. Accepts `none` (no logging), `command` (logs command usage), and `spectate` (logs command usage as well as spectate and teleport actions). Default: `none`
+* `cameraPermissionLevel` - Default permission level required to execute the camera command. Default: `4`
+### Crafter and copper bulb
+* `crafterEnabled` - Whether the crafter recipe is enabled or not. Note that this will not disable existing crafter blocks or items. Default: `false`
+* `crafterCooldown` - The cooldown, in game ticks, of crafters. Setting this to `0` will cause it to activate and deactivate without any delay. Only accepts non-negative values. Default: `4`
+* `crafterQuasiPower` - Whether crafters can be quasi-powered or not. Default value: `false`
+* `useTranslatableText` - Whether crafters and copper bulbs will use translatable text for their names. Note that existing items and blocks will not be changed with this option; it only applies to newly obtained items or placed blocks. Default value: `false`
+### Mechanics
+* `mechanicUpdateSkipping` - Whether trapdoor update skipping in 1.20+ should be allowed. Default: `false`
+* `mechanicDisablePoiPropertyCheck` - Whether portal POIs should ignore the check for a portal block when validating nether portal teleport locations. Default: `false`
