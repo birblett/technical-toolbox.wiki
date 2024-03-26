@@ -29,24 +29,24 @@ When loading configuration options on world load or `/toolbox reload_configs`, e
 ## All options
 
 ### Toolbox command
-* `configViewPermissionLevel` - Permission level required to view configurations. Default: `0`
-* `configWriteOnChange` - If enabled, changing configurations will also write to storage. Default: `false`
-* `configWriteOnlyChanges` - If enabled, only non-default configurations will be written to storage. Default: `true`
+* `configViewPermissionLevel` - Permission level required to view configurations. Only accepts values in range [0, 4]. **Default**: `0`
+* `configWriteOnChange` - If enabled, changing configurations will also write to storage. **Default**: `false`
+* `configWriteOnlyChanges` - If enabled, only non-default configurations will be written to storage. **Default**: `true`
 ### Alias command
-* `aliasDefaultPermission` - Default permission level required to execute aliases. Can be overridden by individual aliases. Default: `0`
-* `aliasDefaultSeparator` - Default argument separator for new aliases. Default: `,`
+* `aliasDefaultPermission` - Default permission level required to execute aliases. Can be overridden by individual aliases. Only accepts values in range [0, 4]. **Default**: `0`
+* `aliasDefaultSeparator` - Default argument separator for new aliases. **Default**: `,`
 ### Camera command
-* `cameraCommand` - Camera command string. Default: `cam`
-* `cameraGeneratesChunks` - Whether players in camera mode should load chunks. Separate from the similar gamerule. Default: `false`
-* `cameraCanSpectate` - Whether players in camera mode can spectate (take the perspective of) another entity. Default: `false`
-* `cameraCanTeleport` - Whether players in camera mode are allowed to teleport to other players. Default: `false`
-* `cameraConsoleLogging` - The logging level of camera command actions. Accepts `none` (no logging), `command` (logs command usage), and `spectate` (logs command usage as well as spectate and teleport actions). Default: `none`
-* `cameraPermissionLevel` - Default permission level required to execute the camera command. Default: `4`
+* `cameraCommand` - Camera command string. **Default**: `cam`
+* `cameraGeneratesChunks` - Whether players in camera mode should load chunks. Separate from the similar gamerule. **Default**: `false`
+* `cameraCanSpectate` - Whether players in camera mode can spectate (take the perspective of) another entity. **Default**: `false`
+* `cameraCanTeleport` - Whether players in camera mode are allowed to teleport to other players. **Default**: `false`
+* `cameraConsoleLogging` - The logging level of camera command actions. Accepts `none` (no logging), `command` (logs command usage), and `spectate` (logs command usage as well as spectate and teleport actions). **Default**: `none`
+* `cameraPermissionLevel` - Default permission level required to execute the camera command. Only accepts values in range [0, 4]. **Default**: `4`
 ### Crafter and copper bulb
-* `crafterEnabled` - Whether the crafter recipe is enabled or not. Note that this will not disable existing crafter blocks or items. Default: `false`
-* `crafterCooldown` - The cooldown, in game ticks, of crafters. Setting this to `0` will cause it to activate and deactivate without any delay. Only accepts non-negative values. Default: `4`
-* `crafterQuasiPower` - Whether crafters can be quasi-powered or not. Default value: `false`
-* `useTranslatableText` - Whether crafters and copper bulbs will use translatable text for their names. Note that existing items and blocks will not be changed with this option; it only applies to newly obtained items or placed blocks. Default value: `false`
+* `crafterEnabled` - Whether the crafter recipe is enabled or not. Note that this will not disable existing crafter blocks or items. **Default**: `false`
+* `crafterCooldown` - The cooldown, in game ticks, of crafters. Setting this to `0` will cause it to activate and deactivate without any delay. Only accepts non-negative values. **Default**: `4`
+* `crafterQuasiPower` - Whether crafters can be quasi-powered or not. **Default**: `false`
+* `useTranslatableText` - Whether crafters and copper bulbs will use translatable text for their names. Note that existing items and blocks will not be changed with this option; it only applies to newly obtained items or placed blocks. **Default**: `false`
 ### Mechanics
-* `mechanicUpdateSkipping` - Whether trapdoor update skipping in 1.20+ should be allowed. Default: `false`
-* `mechanicDisablePoiPropertyCheck` - Whether portal POIs should ignore the check for a portal block when validating nether portal teleport locations. Default: `false`
+* `mechanicUpdateSkipping` - Whether trapdoor update skipping in 1.20+ should be allowed. **Default**: `false`
+* `mechanicDisablePoiPropertyCheck` - Whether portal POIs should ignore the check for a portal block when validating nether portal teleport locations. **Default**: `false`
