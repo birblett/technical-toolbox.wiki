@@ -4,5 +4,5 @@ Technical Toolbox will additionally serve as a method of preserving legacy or bu
 
 ## List of configurable mechanics
 
-* Trapdoor-based update skipping (`mechanicUpdateSkipping`): allows for trapdoors to be used to update skip. For 1.20+ only.
-* Disable portal POI property check (`mechanicDisablePoiPropertyCheck`): in 1.16 versions, a small change was made to nether portal POIs such that they would always check for a portal block at the destination location. This reverts that change, making portal-less POIs possible again.
+* Trapdoor-based update skipping (`mechanicUpdateSkipping`) - Allows for trapdoors to be used to update skip. For 1.20+ only.
+* Disable portal POI property check (`mechanicDisablePoiPropertyCheck`) - In 1.16 versions, a small change was made to nether portal POIs such that they would always check for a portal block at the destination location. This reverts that change, making portal-less POIs possible again.
