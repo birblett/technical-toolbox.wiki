@@ -5,10 +5,10 @@ Configuration may be done via the `/toolbox` command, and will read to and write
 ### Command tree
 
 `/toolbox`<br/>
-&nbsp; &nbsp; ⌞`config <option>` - provides info relating to the specified option if not continued.<br/>
-&nbsp; &nbsp; &nbsp; &nbsp; ⌞`<value>` - sets the provided configuration option to the given value. Requires permission level 4 (op).<br/>
 &nbsp; &nbsp; ⌞`reload_configs` - Reloads configured options, fully overwriting existing configurations. Requires permission level 4 (op).<br/>
 &nbsp; &nbsp; ⌞`save_configs` - Writes all current configured options to disk. Requires permission level 4 (op).<br/>
+&nbsp; &nbsp; ⌞`config <option>` - provides info relating to the specified option if not continued.<br/>
+&nbsp; &nbsp; &nbsp; &nbsp; ⌞`<value>` - sets the provided configuration option to the given value. Requires permission level 4 (op).<br/>
 
 ### Viewing configurations
 Configuration-related information can be viewed with `/toolbox config <option>`. By default this is available to all users, but this can be changed via the `configViewPermissionLevel` option. It will provide the current value of the configuration option as well as the default value if the two are different.
