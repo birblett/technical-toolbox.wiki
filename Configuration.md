@@ -1,4 +1,6 @@
-## Configuration Command
+Technical Toolbox is a relatively configurable mod, and all of its options can be configured in-game or in your favorite text editor.
+
+## Command
 
 Configuration may be done via the `/toolbox` command, and will read to and write from `saves/<world>/toolbox.conf`, meaning every world has its own set of configurations.
 
@@ -10,17 +12,17 @@ Configuration may be done via the `/toolbox` command, and will read to and write
 &nbsp; &nbsp; ⌞`config <option>` - provides info relating to the specified option if not continued.<br/>
 &nbsp; &nbsp; &nbsp; &nbsp; ⌞`<value>` - sets the provided configuration option to the given value. Requires permission level 4 (op).<br/>
 
-### Viewing configurations
+### Viewing
 Configuration-related information can be viewed with `/toolbox config <option>`. By default this is available to all users, but this can be changed via the `configViewPermissionLevel` option. It will provide the current value of the configuration option as well as the default value if the two are different.
 
-### Modifying configurations
+### Modifying
 Configurations can be modified by extending the previous command to `/toolbox config <option> <value>`. If the provided value is not a valid value, it will send an error message detailing the types of values allowed.
 
-### Saving configurations
+### Saving
 
 Configurations are viewable by all users by default. Default configuration options will not be saved on server close, world quit, or `/toolbox save_configs` unless otherwise specified. Configuration options not specified within the configuration file will use their default values. 
 
-### Loading or reloading configurations
+### Loading and reloading
 
 When loading configuration options on world load or `/toolbox reload_configs`, existing configuration options, including default values, will be completely overwritten even if not specified in `toolbox.conf`.
 
