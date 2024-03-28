@@ -43,8 +43,10 @@ When loading configuration options on world load or `/toolbox reload_configs`, e
 * `cameraConsoleLogging` - The logging level of camera command actions. Accepts `none` (no logging), `command` (logs command usage), and `spectate` (logs command usage as well as spectate and teleport actions). **Default**: `none`
 * `cameraPermissionLevel` - Default permission level required to execute the camera command. Only accepts values in range [0, 4]. **Default**: `4`
 ### Crafter and copper bulb
-* `crafterEnabled` - Whether the crafter recipe is enabled or not. Note that this will not disable existing crafter blocks or items. **Default**: `false`
-* `crafterCooldown` - The cooldown, in game ticks, of crafters. Setting this to `0` will cause it to activate and deactivate without any delay. Only accepts non-negative values. **Default**: `4`
+* `copperBulbEnabled` - Whether the copper bulb recipe is enabled or not. Note that this will not disable crafter blocks or items, or prevent the crafting of waxed bulb variants. **Default**: `false`
+* `copperBulbDelay` - The cooldown, in game ticks, of copper bulbs. Setting this to `0` will cause it to activate and deactivate without any delay. Only accepts non-negative values. **Default**: `0`
+* `crafterEnabled` - Whether the crafter recipe is enabled or not. Note that this will not disable crafter blocks or items. **Default**: `false`
+* `crafterCooldown` - The cooldown, in game ticks, of crafters. Setting this to `0` will cause it to activate and deactivate without any delay, while setting this to `1` will restore the pre-23w46a behavior. Only accepts non-negative values. **Default**: `4`
 * `crafterQuasiPower` - Whether crafters can be quasi-powered or not. **Default**: `false`
 * `useTranslatableText` - Whether crafters and copper bulbs will use translatable text for their names. Note that existing items and blocks will not be changed with this option; it only applies to newly obtained items or placed blocks. **Default**: `false`
 ### Mechanics
