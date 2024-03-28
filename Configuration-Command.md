@@ -26,6 +26,20 @@ When loading configuration options on world load or `/toolbox reload_configs`, e
 
 ***
 
+## File structure
+
+The configuration file `toolbox.conf` is generated in the the `saves/[your_world]` directory on world load if not already present. When modifying this file, you MUST have console access or operator permissions to run `/toolbox reload_configs` in order for new configurations to be applied. If not reloaded, these will be overwritten on world close. Alternatively, modifying the configurations while the server is off will allow those configurations to be applied the next time it's loaded. 
+
+Configurations in `toolbox.conf` follow the format `option: value`, one per line. An example of a valid configuration file is provided below:
+
+#### **`toolbox.conf`**
+```
+configWriteOnChange: true
+cameraPermissionLevel: 0
+```
+
+***
+
 ## All options
 
 ### Toolbox command
