@@ -1,6 +1,6 @@
 Aliases are a tool for server admins and op-level players to create aliases and scripts for automation of simple tasks and are conceptually similar to functions, but with a higher degree of configurability. They also serve as a way to bypass permission level requirements on certain commands. Examples may include creating aliases of `/data` or `/execute`, which can be time consuming or awkward to type out. Aliases may be a single command aliased to a shorter command string or a sequence of commands, and can accept user-defined arguments. If an alias is a script (multiple commands executed sequentially), a command failing will terminate the execution of the script.
 
-## Alias command
+## Command
 The in-game `/alias` command allows for creating, viewing, and modifying aliases in-game, and will read from/save to the `saves/<world>/toolbox_aliases/` directory, meaning every world has its own set of aliases. **Important note:** if modifying alias files instead of modifying them ingame, you MUST use `/alias reload` to have the changes reflected. Additionally, they will be overwritten on world close if this sync is never done.
 
 ## Command tree
@@ -19,7 +19,7 @@ All of the following subcommands (with the exception of `/alias list`) require o
 &nbsp; &nbsp; &nbsp; &nbsp; ⌞`remove <pos>` - Removes the command at the specified position. Cannot remove the last line in an alias.<br/>
 &nbsp; &nbsp; &nbsp; &nbsp; ⌞`permission <pos>` - Removes the command at the specified position. Cannot remove the last line in an alias.<br/>
 
-## Alias structure
+## Structure
 Aliases are stored as alias files named `<alias_name>.alias`. Alias files are formatted as follows:
 
 #### `alias_format_example.alias`
@@ -36,7 +36,7 @@ commandN
 
 The alias argument is required, as it will determine the name of both the alias and command. The filename is irrelevant, but keep in mind that it will be completely deleted if different from the name. Neither the permission level nor argument separator are required, and will default to their world-specific default values (`0` and `,` respectively) if not specified. These default values can be tweaked via the `/toolbox config` command, under the options `aliasDefaultPermission` and `aliasDefaultSeparator`.
 
-## Alias execution
+## Execution
 Adding an alias also registers it as a usable command under its name. For example, doing `/alias add c gamemode creative` will bind `/c` to `/gamemode creative`. If an alias has multiple commands, commands will be executed sequentially, but halt whenever a command fails to execute. Take the following alias, for example:
 
 #### `alias_example.alias`
