@@ -72,16 +72,16 @@ Arguments by default are not sanitized nor checked when passed as an input. This
 
 Note that `player` is not sanitized, so a user could hypothetically run a command like `arg_example @e, ~, -100, ~, survival` which would translate to `execute as @e at @s run tp @s ~ -100 ~`, teleporting every single entity into the void. This is not even considering everything else that could potentially be done in more complex commands like `/data` and including `/execute`. Obviously this is heavily abusable and not ideal, which is why aliases provide basic validation on arguments which prevent the execution of the command if validation failed. Validators are inserted to aliases as commands to be executed, but are not commands in the strictest sense, but rather parsed and executed by the alias interpreter itself. The list of validators and their syntax is as follows:
 
-* `int(arg)` - checks if the argument provided is an integer
-* `float(arg)` - checks if the argument provided is a float or integer
-* `double(arg)` - checks if the argument provided is a double, float, or integer
-* `boolean(arg)` - checks if the argument provided is either `true` or `false`
-* `word(arg)` - checks if the argument is a string without space
-* `letters(arg)` - checks if the argument is purely alphabetical (a-Z)
-* `alphanumeric(arg)` - checks if the argument is purely alphanumeric (a-Z, 0-9)
-* `equals(arg, other1, other2, ..., otherN)` - checks if the argument matches any of the provided strings exactly
-* `ci_equals(arg, other1, other2, ..., otherN)` - checks if the argument matches any of the provided strings, ignoring case
-* `regex(arg, regex)` - checks if the argument is an exact match for the given regex
+* `int(arg)` - Checks if the argument provided is an integer
+* `float(arg)` - Checks if the argument provided is a float or integer
+* `double(arg)` - Checks if the argument provided is a double, float, or integer
+* `boolean(arg)` - Checks if the argument provided is either `true` or `false`
+* `word(arg)` - Checks if the argument is a string without space
+* `letters(arg)` - Checks if the argument is purely alphabetical (a-Z)
+* `alphanumeric(arg)` - Checks if the argument is purely alphanumeric (a-Z, 0-9)
+* `equals(arg, other1, other2, ..., otherN)` - Checks if the argument matches any of the provided strings exactly
+* `ci_equals(arg, other1, other2, ..., otherN)` - Checks if the argument matches any of the provided strings, ignoring case
+* `regex(arg, regex)` - Checks if the argument is an exact match for the given regex
 
 An example of an alias with argument validation is provided below:
 
