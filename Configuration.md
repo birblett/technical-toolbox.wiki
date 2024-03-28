@@ -1,4 +1,4 @@
-## Usage
+## Configuration Command
 
 Configuration is done via the `/toolbox` command, and will read to and write from `saves/<world>/toolbox.conf`, meaning every world has its own set of configurations.
 
