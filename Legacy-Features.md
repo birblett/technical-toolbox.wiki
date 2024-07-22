@@ -4,8 +4,8 @@ Technical Toolbox has configurable options to re-enable legacy mechanics/feature
 
 ## List of configurable features
 
-* [1.16+] Disable portal POI property check (`legacyDisablePoiPropertyCheck`) - When enabled, Nether Portal POIs will no longer check for the `HORIZONTAL_AXIS` property. Hypothetically allows for portal-less POIs but too lazy to check/test.
-* [1.21+] No ticked End Crystal collision (`legacyEndCrystalCollision`) - When enabled, disables the per-tick collision check for End Crystals.
-* [1.21+] End Crystal fire damage (`legacyEndCrystalFireDamage`) - When enabled, allows End Crystals take fire damage.
-* [1.21+] Legacy Bad Omen mechanics (`legacyBadOmenMechanics`) - When enabled, raid captains no longer drop Ominous Bottles and instead directly apply the Bad Omen effect, and Bad Omen instantly triggers raids.
-* [1.20+] Trapdoor-based update skipping (`legacyDisablePoiPropertyCheck`) - Allows for trapdoors to be used to update skip.
+* [1.16+] `legacyDisablePoiPropertyCheck` - When enabled, Nether Portal POIs will no longer check for the `HORIZONTAL_AXIS` property. Hypothetically allows for portal-less POIs but too lazy to check/test.
+* [1.21+] `legacyEndCrystalCollision` - When enabled, disables the per-tick collision check for End Crystals.
+* [1.21+] `legacyEndCrystalFireDamage` - When enabled, allows End Crystals take fire damage.
+* [1.21+] `legacyBadOmen` - When enabled, raid captains no longer drop Ominous Bottles and instead directly apply the Bad Omen effect, and Bad Omen instantly triggers raids.
+* [1.20+] `legacyTrapdoorUpdateSkipping` - Allows for trapdoors to be used to update skip.
