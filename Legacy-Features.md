@@ -4,9 +4,9 @@ Technical Toolbox has configurable options to re-enable legacy mechanics/feature
 
 ## List of configurable features
 
-* [1.21+] `legacyEndCrystalFireDamage` - Allows End Crystals take fire damage. Default: `false`
 * [1.21+] `legacyBadOmen` - Raid captains no longer drop Ominous Bottles and instead directly apply the Bad Omen effect, and Bad Omen instantly triggers raids. Default: `false`
 * [1.16+] `legacyDisablePoiPropertyCheck` - Nether Portal POIs will no longer check for the `HORIZONTAL_AXIS` property. Hypothetically allows for portal-less POIs but too lazy to check/test. Default: `false`
 * [1.21+] `legacyEndCrystalCollision` - Disables the per-tick collision check for End Crystals. Default: `false`
+* [1.21+] `legacyEndCrystalFireDamage` - Allows End Crystals take fire damage. Default: `false`
 * [All versions] `legacyProtectionCompatibility` - Allows all protection enchantments to be combined with each other. Default: `false`
 * [1.20+] `legacyTrapdoorUpdateSkipping` - Allows for trapdoors to be used to update skip. Default: `false`
