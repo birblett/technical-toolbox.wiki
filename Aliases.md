@@ -17,7 +17,8 @@ All of the following subcommands (with the exception of `/alias list`) require o
 &nbsp; &nbsp; &nbsp; &nbsp; ⌞`insert <pos> <command>` - Inserts a command at the specified position.<br/>
 &nbsp; &nbsp; &nbsp; &nbsp; ⌞`set <pos> <command>` - Overwrites the command at the specified position.<br/>
 &nbsp; &nbsp; &nbsp; &nbsp; ⌞`remove <pos>` - Removes the command at the specified position. Cannot remove the last line in an alias.<br/>
-&nbsp; &nbsp; &nbsp; &nbsp; ⌞`permission <pos>` - Removes the command at the specified position. Cannot remove the last line in an alias.<br/>
+&nbsp; &nbsp; &nbsp; &nbsp; ⌞`permission <0-4>` - Sets the required permission level for the command.<br/>
+&nbsp; &nbsp; &nbsp; &nbsp; ⌞`silent <true/false>` - Determines whether the command should provide feedback to the player or not.<br/>
 
 ## Structure
 Aliases are stored as alias files named `<alias_name>.alias`. Alias files are formatted as follows:
@@ -27,6 +28,7 @@ Aliases are stored as alias files named `<alias_name>.alias`. Alias files are fo
 Alias: <name>
 Permission: <required permission level>
 Argument separator: <argument separator>
+Silent: <true/false>
 Command list:
 command1
 command2
@@ -34,7 +36,7 @@ command2
 commandN
 ```
 
-The alias argument is required, as it will determine the name of both the alias and command. The filename is irrelevant, but keep in mind that it will be completely deleted if different from the name. Neither the permission level nor argument separator are required, and will default to their world-specific default values (`0` and `,` respectively) if not specified. These default values can be tweaked via the `/toolbox config` command, under the options `aliasDefaultPermission` and `aliasDefaultSeparator`.
+The alias argument is required, as it will determine the name of both the alias and command. The filename is irrelevant, but keep in mind that it will be completely deleted if different from the name. The permission level, argument separator, and silent field are not required, and will default to their world-specific default values (`0`, `,`, and `false` respectively) if not specified. These default values can be tweaked via the `/toolbox config` command, under the options `aliasDefaultPermission`, `aliasDefaultSeparator`, and `aliasDefaultSilent`.
 
 ## Execution
 Adding an alias also registers it as a usable command under its name. For example, doing `/alias add c gamemode creative` will bind `/c` to `/gamemode creative`. If an alias has multiple commands, commands will be executed sequentially, but halt whenever a command fails to execute. Take the following alias, for example:
