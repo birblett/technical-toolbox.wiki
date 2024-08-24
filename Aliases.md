@@ -30,6 +30,18 @@ All of the following subcommands (with the exception of `/alias list`) require o
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; ⌞`remove <argument>` - Removes a given argument, if present.<br/>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; ⌞`rename <argument> <new_name>` - Renames a given argument, if present.
 
+## List of configurable options
+
+This is a relatively detailed description of what each option does. Defaults and accepted values can be found on the [configuration page](https://github.com/birblett/technical-toolbox/wiki/Configuration#alias-command).
+
+* `aliasDefaultPermission` - The default permission level required to execute an alias, if one is not specified. This is 0 by default, but can be overridden on an individual basis.
+* `aliasDefaultSilent` - The default state of whether aliases should execute silently or not. This defaults to false, but can be overridden on an individual basis.
+* `aliasInstructionLimit` - The maximum number of instructions an alias program can run before stopping automatically. This defaults to 50,000 but can generally be increased without much risk, although there is generally no need for that.
+* `aliasMaxRecursionDepth` - The maximum depth of recursive alias calls. This defaults to 500 and setting it higher (or even with a limit of 500!) may result in a stack overflow if not careful.
+* `aliasCompileOnModification` - Whether aliases should compile automatically when modified or not. This defaults to `true`; if otherwise, aliases can be recompiled with `/alias compile`.
+* `aliasRecycleBinSize` - Sets the size of the per-world alias recycle bin. Alias files whose names do not correspond to an alias will be sent here; going above the size will result in the oldest files getting deleted first. Defaults to 50.
+
+
 ## Structure
 Aliases are stored as alias files named `<alias_name>.alias`. Alias files are formatted as follows:
 
