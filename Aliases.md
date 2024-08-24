@@ -153,6 +153,8 @@ Command list:
 ```
 This is the classic fizzbuzz problem; the argument provided determines the number to iterate up to. String concatenation is used to coerce the variable `x` to a string type.
 
+***
+
 ## Notes
 
 - Aliases have a default instruction limit of 50,000 instructions (NOT lines of code) and a maximum of 500 recursive calls. The instruction limit is fairly easily configurable with little consequence, but recursion limits, while configurable, are not recommended to be changed as the memory usage can cause stack overflow exceptions, crashing the game.
