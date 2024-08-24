@@ -2,7 +2,7 @@ Aliases are a tool for server admins and op-level players to create aliases and 
 
 ***
 
-# Command
+## Command
 The in-game `/alias` command allows for creating, viewing, and modifying aliases in-game, and will read from/save to the `saves/<world>/toolbox_aliases/` directory, meaning every world has its own set of aliases. **Important note:** if modifying alias files instead of modifying them ingame, you MUST use `/alias reload` to have the changes reflected. Additionally, they will be overwritten on world close if this sync is never done.
 
 ## Command tree
