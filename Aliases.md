@@ -1,6 +1,8 @@
 Aliases are a tool for server admins and op-level players to create aliases and scripts for automation of simple tasks and are conceptually similar to functions, but with a higher degree of configurability. They also serve as a way to bypass permission level requirements on certain commands. Examples may include creating aliases of `/data` or `/execute`, which can be time consuming or awkward to type out. Aliases may be a single command aliased to a shorter command string or a sequence of commands, and can accept user-defined arguments. If an alias is a script (multiple commands executed sequentially), a command failing will terminate the execution of the script.
 
-## Command
+***
+
+# Command
 The in-game `/alias` command allows for creating, viewing, and modifying aliases in-game, and will read from/save to the `saves/<world>/toolbox_aliases/` directory, meaning every world has its own set of aliases. **Important note:** if modifying alias files instead of modifying them ingame, you MUST use `/alias reload` to have the changes reflected. Additionally, they will be overwritten on world close if this sync is never done.
 
 ## Command tree
@@ -30,7 +32,9 @@ All of the following subcommands (with the exception of `/alias list`) require o
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; ⌞`remove <argument>` - Removes a given argument, if present.<br/>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; ⌞`rename <argument> <new_name>` - Renames a given argument, if present.
 
-## List of configurable options
+***
+
+# List of configurable options
 
 This is a relatively detailed description of what each option does. Defaults and accepted values can be found on the [configuration page](https://github.com/birblett/technical-toolbox/wiki/Configuration#alias-command).
 
@@ -41,8 +45,9 @@ This is a relatively detailed description of what each option does. Defaults and
 * `aliasCompileOnModification` - Whether aliases should compile automatically when modified or not. This defaults to `true`; if otherwise, aliases can be recompiled with `/alias compile`.
 * `aliasRecycleBinSize` - Sets the size of the per-world alias recycle bin. Alias files whose names do not correspond to an alias will be sent here; going above the size will result in the oldest files getting deleted first. Defaults to 50.
 
+***
 
-## Structure
+## File Structure
 Aliases are stored as alias files named `<alias_name>.alias`. Alias files are formatted as follows:
 
 #### `alias_format_example.alias`
