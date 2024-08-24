@@ -138,4 +138,6 @@ This is the classic fizzbuzz problem; the argument provided determines the numbe
 
 ## Notes
 
-Aliases have a default instruction limit of 50,000 instructions (NOT lines of code) and a maximum of 500 recursive calls. The instruction limit is fairly easily configurable with little consequence, but recursion limits, while configurable, are not recommended to be changed as the memory usage can cause stack overflow exceptions, crashing the game.
+- Aliases have a default instruction limit of 50,000 instructions (NOT lines of code) and a maximum of 500 recursive calls. The instruction limit is fairly easily configurable with little consequence, but recursion limits, while configurable, are not recommended to be changed as the memory usage can cause stack overflow exceptions, crashing the game.
+
+- Alias files for the previously used examples can be found [here](https://github.com/birblett/technical-toolbox/tree/1.21/examples/alias).
