@@ -34,7 +34,7 @@ All of the following subcommands (with the exception of `/alias list`) require o
 
 ***
 
-# List of configurable options
+## List of configurable options
 
 This is a relatively detailed description of what each option does. Defaults and accepted values can be found on the [configuration page](https://github.com/birblett/technical-toolbox/wiki/Configuration#alias-command).
 
