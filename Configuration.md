@@ -1,5 +1,7 @@
 Technical Toolbox is a relatively configurable mod, and all of its options can be configured in-game or in your favorite text editor.
 
+***
+
 ## Command
 
 Configuration may be done via the `/toolbox` command, and will read to and write from `saves/<world>/toolbox.conf`, meaning every world has its own set of configurations.
