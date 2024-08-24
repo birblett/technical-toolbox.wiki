@@ -50,6 +50,7 @@ cameraPermissionLevel: 0
 * `configViewPermissionLevel` - Permission level required to view configurations. Only accepts values in range [0, 4]. **Default**: `0`
 * `configWriteOnChange` - If enabled, changing configurations will also write to storage. **Default**: `false`
 * `configWriteOnlyChanges` - If enabled, only non-default configurations will be written to storage. **Default**: `true`
+
 ### Alias command
 
 * `aliasDefaultPermission` - The default permission level required to execute an alias, if one is not specified. **Default**: `0`
@@ -66,6 +67,13 @@ cameraPermissionLevel: 0
 * `cameraCanTeleport` - Whether players in camera mode are allowed to teleport to other players. **Default**: `false`
 * `cameraConsoleLogging` - The logging level of camera command actions. Accepts `none` (no logging), `command` (logs command usage), and `spectate` (logs command usage as well as spectate and teleport actions). **Default**: `none`
 * `cameraPermissionLevel` - Default permission level required to execute the camera command. Only accepts values in range [0, 4]. **Default**: `4`
+
+### Stat command
+* `statTrackPermissionLevel` - Permission level required to use the `/stat track` subcommand. **Default**: `0`
+* `statModifyPermissionLevel` - Permission level required to modify stats.  **Default**: `4`
+* `statRefreshOnModify` - Whether stats refresh automatically when modified.  **Default**: `true`
+* `statRefreshPermissionLevel` - Default permission level to refresh stats forcefully.  **Default**: `4`
+
 ### Crafter and copper bulb
 * `copperBulbEnabled` - Whether the copper bulb recipe is enabled or not. Note that this will not disable crafter blocks or items, or prevent the crafting of waxed bulb variants. **Default**: `false`
 * `copperBulbDelay` - The cooldown, in game ticks, of copper bulbs. Setting this to `0` will cause it to activate and deactivate without any delay. Only accepts non-negative values. **Default**: `0`
