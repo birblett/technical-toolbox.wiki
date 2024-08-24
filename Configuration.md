@@ -73,3 +73,8 @@ cameraPermissionLevel: 0
 * `statModifyPermissionLevel` - Permission level required to modify stats.  **Default**: `4`
 * `statRefreshOnModify` - Whether stats refresh automatically when modified.  **Default**: `true`
 * `statRefreshPermissionLevel` - Default permission level to refresh stats forcefully.  **Default**: `4`
+
+For information on features, backports, and legacy features, see their individual pages instead:
+* [Legacy Features](https://github.com/birblett/technical-toolbox/wiki/Legacy-Features)
+* Backports (WIP)
+* [Misc. Features](https://github.com/birblett/technical-toolbox/wiki/Miscellaneous-Features)
