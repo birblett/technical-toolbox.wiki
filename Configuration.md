@@ -50,12 +50,12 @@ cameraPermissionLevel: 0
 * `configWriteOnlyChanges` - If enabled, only non-default configurations will be written to storage. **Default**: `true`
 ### Alias command
 
-* aliasDefaultPermission - The default permission level required to execute an alias, if one is not specified. **Default**: `0`
-* aliasDefaultSilent - Whether aliases should execute silently or not. **Default**: `false`
-* aliasInstructionLimit - The maximum number of instructions an alias program can execute before stopping automatically. **Default**: `50000`
-* aliasMaxRecursionDepth - The maximum depth of recursive alias calls. **Default**: `500`
-* aliasCompileOnModification - Whether aliases should compile automatically when modified or not. **Default**: `true`
-* aliasRecycleBinSize - Sets the size of the per-world alias recycle bin. **Default**: `50`
+* `aliasDefaultPermission` - The default permission level required to execute an alias, if one is not specified. **Default**: `0`
+* `aliasDefaultSilent` - Whether aliases should execute silently or not. **Default**: `false`
+* `aliasInstructionLimit` - The maximum number of instructions an alias program can execute before stopping automatically. **Default**: `50000`
+* `aliasMaxRecursionDepth` - The maximum depth of recursive alias calls. **Default**: `500`
+* `aliasCompileOnModification` - Whether aliases should compile automatically when modified or not. **Default**: `true`
+* `aliasRecycleBinSize` - Sets the size of the per-world alias recycle bin. **Default**: `50`
 
 ### Camera command
 * `cameraCommand` - Camera command string. **Default**: `cam`
