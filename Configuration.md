@@ -73,14 +73,3 @@ cameraPermissionLevel: 0
 * `statModifyPermissionLevel` - Permission level required to modify stats.  **Default**: `4`
 * `statRefreshOnModify` - Whether stats refresh automatically when modified.  **Default**: `true`
 * `statRefreshPermissionLevel` - Default permission level to refresh stats forcefully.  **Default**: `4`
-
-### Crafter and copper bulb
-* `copperBulbEnabled` - Whether the copper bulb recipe is enabled or not. Note that this will not disable crafter blocks or items, or prevent the crafting of waxed bulb variants. **Default**: `false`
-* `copperBulbDelay` - The cooldown, in game ticks, of copper bulbs. Setting this to `0` will cause it to activate and deactivate without any delay. Only accepts non-negative values. **Default**: `0`
-* `crafterEnabled` - Whether the crafter recipe is enabled or not. Note that this will not disable crafter blocks or items. **Default**: `false`
-* `crafterCooldown` - The cooldown, in game ticks, of crafters. Setting this to `0` will cause it to activate and deactivate without any delay, while setting this to `1` will restore the pre-23w46a behavior. Only accepts non-negative values. **Default**: `4`
-* `crafterQuasiPower` - Whether crafters can be quasi-powered or not. **Default**: `false`
-* `useTranslatableText` - Whether crafters and copper bulbs will use translatable text for their names. Note that existing items and blocks will not be changed with this option; it only applies to newly obtained items or placed blocks. **Default**: `false`
-### Mechanics
-* `mechanicUpdateSkipping` - Whether trapdoor update skipping in 1.20+ should be allowed. **Default**: `false`
-* `mechanicDisablePoiPropertyCheck` - Whether portal POIs should ignore the check for a portal block when validating nether portal teleport locations. **Default**: `false`
