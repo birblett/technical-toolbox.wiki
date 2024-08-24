@@ -19,14 +19,12 @@ Minecraft provides in-game scoreboards to track statistics like blocks mined or 
 
 ## List of configurable options
 
-This is a relatively detailed description of what each option does. Defaults and accepted values can be found on the [configuration page](https://github.com/birblett/technical-toolbox/wiki/Configuration#camera-command).
+This is a relatively detailed description of what each option does. Defaults and accepted values can be found on the [configuration page](https://github.com/birblett/technical-toolbox/wiki/Configuration#stat-command).
 
-* `cameraCommand` - Determines the command string used to enter camera mode. This is `/cam` by default, but can be changed to basically anything.
-* `cameraGeneratesChunks` - Whether players in camera mode should load chunks. This is entirely separate from the `spectatorsGenerateChunks` gamerule and will override it if the gamerule is set to `true` but this option is set to `false`.
-* `cameraCanSpectate` - Whether players in camera mode can spectate (take the perspective of) another entity. If enabled, this action can also be tracked through logging, if enabled.
-* `cameraCanTeleport` - Whether players in camera mode are allowed to teleport to other players. If enabled, this action can also be tracked through logging, if enabled.
-* `cameraConsoleLogging` - The logging level of camera command actions. Accepts `none` (no logging), `command` (logs command usage), and `spectate` (logs command usage as well as spectate and teleport actions). Logs will be outputted to the console.
-* `cameraPermissionLevel` - Default permission level required to execute the camera command. As the default is `4`, this configuration must be changed to allow for camera mode usage.
+* `statTrackPermissionLevel` - Permission level required to use the `/stat track` subcommand. Defaults to `0` - this can be set higher and aliased to if restricting the type of stats tracked is preferable.
+* `statModifyPermissionLevel` - Permission level required to modify stats. Defaults to `4`.
+* `statRefreshOnModify` - Whether stats refresh automatically when modified. Defaults to `true`, but if the minor lag on refresh is a concern, this can be disabled in favor of using `/stat refresh`.
+* `statRefreshPermissionLevel` - Default permission level to refresh stats forcefully. Defaults to `4`.
 
 ## Single Criteria
 `/stat track criterion <criterion> below_name/list/sidebar` will allow for tracking single, unmodified criteria. If the stat is not yet being tracked or has not been initialized, all existing player values regarding the selected criteria will be refreshed. If a desync between the displayed stat and actual stat happens somehow (this should not be possible, but just in case), or if the `statRefreshOnModify` configuration option is set to false, `/stat refresh` can be used with operator permissions to refresh all existing tracked stats.
